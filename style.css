@@ -2188,6 +2188,23 @@ button { font: inherit; }
 }
 
 @media (orientation: landscape) and (pointer: coarse) and (max-height: 600px) {
+  #guestbook {
+    height: 94vh;
+    height: 94dvh;
+    overflow: hidden;
+  }
+  .guestbook-paper {
+    height: 100%;
+    aspect-ratio: auto;
+    overflow: hidden;
+  }
+  .guestbook-scroll {
+    top: max(17%, 56px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
+  }
+  #guestbookClose { top: 3%; }
   .handwriting { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
   .handwriting label { min-width: 0; }
   .handwriting span { padding: 4px; white-space: nowrap; }
