@@ -2186,3 +2186,9 @@ button { font: inherit; }
   .guestbook-submit { min-height: 44px; }
   #guestbookClose { min-width: 44px; min-height: 44px; }
 }
+
+@media (orientation: landscape) and (pointer: coarse) and (max-height: 600px) {
+  .handwriting { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  .handwriting label { min-width: 0; }
+  .handwriting span { padding: 4px; white-space: nowrap; }
+}
