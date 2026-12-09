@@ -2158,3 +2158,31 @@ button { font: inherit; }
 
 .page-arrow { display: grid; place-items: center; padding: 0; }
 .page-arrow svg { display: block; width: 20px; height: 20px; pointer-events: none; }
+
+@media (orientation: landscape) and (pointer: coarse) {
+  #guestbook {
+    width: min(440px, 92vw);
+    max-height: 94dvh;
+    overflow-y: auto;
+    overflow-x: hidden;
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
+  }
+  .guestbook-paper {
+    width: 100%;
+    min-height: 0;
+  }
+  .guestbook-scroll {
+    font-size: 14px;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+  }
+  #guestbookForm { gap: 7px; }
+  .handwriting { gap: 6px; }
+  .handwriting span { min-height: 44px; font-size: 12px; }
+  .handwriting .hand-rock span { font-size: 11px; }
+  .handwriting .hand-me span { font-size: 19px; }
+  .handwriting .hand-craft span { font-size: 15px; }
+  .guestbook-submit { min-height: 44px; }
+  #guestbookClose { min-width: 44px; min-height: 44px; }
+}
